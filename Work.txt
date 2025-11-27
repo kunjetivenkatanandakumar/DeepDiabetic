@@ -1,0 +1,34 @@
+DeepDiabetic An Identification System of Diabetic Eye Diseases Using Deep Neural Networks
+
+Deep learning, diabetic eye disease, multi-class classification, offline augmented, online
+augmented, retinal fundus images.
+
+
+IEEE Transaction on Machine Learning,Volume:12,Issue Date:16.January.2024
+
+
+
+DeepDiabetic
+
+deepdiabetic
+
+
+predict_diabetic_eye_diseases
+
+
+
+
+Members
+---------
+
+Fid	
+PatientAge	
+PatientSex	
+Left_Diagnostic_Keywords	
+RightDiagnostic_Keywords	
+Glucose	
+DiabetesPedigreeFunction	
+BMI	
+LATITUDE	
+LONGITUDE
+Prediction
